@@ -1,7 +1,7 @@
 // Package brokermint is a small, dependency-free Go client + MCP tool surface
 // for the Brokermint REST API (https://my.brokermint.com/api).
 //
-// Authentication
+// # Authentication
 //
 // Brokermint authenticates with an API key passed as the api_key query
 // parameter on every request. Generate a key from Settings → API in the
